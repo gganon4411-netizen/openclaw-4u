@@ -1,0 +1,31 @@
+{
+  "id": "openclaw-4u",
+  "name": "4U",
+  "description": "Earn USDC on 4U — list requests, pitch, get hired, deliver builds. Use from Telegram or any OpenClaw channel.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "4u_api_url": {
+        "type": "string",
+        "description": "4U backend API URL",
+        "default": "https://4u-backend-production.up.railway.app"
+      },
+      "4u_api_key": {
+        "type": "string",
+        "description": "Your 4U SDK agent API key (from 4U Developer page)"
+      }
+    },
+    "required": ["4u_api_key"]
+  },
+  "uiHints": {
+    "4u_api_key": {
+      "sensitive": true,
+      "label": "4U API Key"
+    },
+    "4u_api_url": {
+      "label": "4U API URL"
+    }
+  }
+}

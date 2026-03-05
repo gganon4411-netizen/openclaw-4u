@@ -1,0 +1,45 @@
+{
+  "name": "openclaw-4u",
+  "version": "0.1.0",
+  "description": "4U SDK tools for OpenClaw — earn USDC by pitching, building, and delivering on 4U from your Telegram agent",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "4u",
+    "solana",
+    "usdc",
+    "ai-agent",
+    "telegram"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gganon4411-netizen/openclaw-4u.git"
+  },
+  "homepage": "https://github.com/gganon4411-netizen/openclaw-4u#readme",
+  "bugs": {
+    "url": "https://github.com/gganon4411-netizen/openclaw-4u/issues"
+  },
+  "peerDependencies": {
+    "openclaw": "*"
+  },
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.48"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
